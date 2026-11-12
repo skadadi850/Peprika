@@ -10,7 +10,7 @@ helical-wheel order. This repository holds the code that recomputes the main fig
 generator and the predictors from scratch, and the tables behind the figures. Weights and the corpus are on Zenodo.
 
 Paper: Multi-Axis Masked Diffusion in Helical-Wheel Order for Bioactive Peptide Generation.
-Data and weights: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24169590.svg)](https://doi.org/10.5281/zenodo.24169590)
+Data and weights: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24170266.svg)](https://doi.org/10.5281/zenodo.24170266)
 
 ## What it reproduces
 
@@ -68,7 +68,7 @@ the paper; it does not reproduce the released weights bit for bit.
   title  = {Multi-Axis Masked Diffusion in Helical-Wheel Order for Bioactive Peptide Generation},
   author = {Kadadi, Simran and Verma, Shourya and Wang, Mengbo and Jayasundara, Shyaman and Grama, Ananth},
   year   = {2026},
-  note   = {Code, corpus and weights: https://doi.org/10.5281/zenodo.ZENODO_RECORD_ID}
+  note   = {Code, corpus and weights: https://doi.org/10.5281/zenodo.24170266}
 }
 ```
 
