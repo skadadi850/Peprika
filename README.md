@@ -12,6 +12,8 @@ generator and the predictors from scratch, and the tables behind the figures. We
 Paper: Multi-Axis Masked Diffusion in Helical-Wheel Order for Bioactive Peptide Generation.
 Data and weights: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24170266.svg)](https://doi.org/10.5281/zenodo.24170266)
 
+[![Paper](https://img.shields.io/badge/Paper-PDF-red)](docs/RECOMB_2027___Bioactive_Peptides__Simran_Final.pdf)
+
 ## What it reproduces
 
 | Output | Command | Needs |
